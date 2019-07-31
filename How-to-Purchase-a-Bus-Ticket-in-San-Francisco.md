@@ -1,0 +1,1 @@
+![How to Purchase a Bus Ticket in San Francisco](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/How%20to%20Purchase%20a%20Bus%20Ticket.svg)
