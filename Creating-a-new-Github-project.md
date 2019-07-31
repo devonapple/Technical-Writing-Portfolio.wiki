@@ -22,14 +22,14 @@ In order to create a new project in Github, you require the following:
 1.  Click the "Create repository" button and your new repository home page will appear.
 
 ## Result
-* If you did not click "Initialize this repository with a README", the home page for this new repository will include Quick setup instructions and other suggestions on how to start your project. See the ["No README file"](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Creating-a-new-Github-project/_edit#no-readme-file "Example new repository with a README file") screenshot under "Examples".
 * If you clicked "Initialize this repository with a README", the home page for this new repository will include a default README section containing the repository name and any description you provided. This README file will be in Markdown format, and can be edited through the Github site. See the ["With a README file"](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Creating-a-new-Github-project/_edit#with-a-readme-file "Example new repository with a README file") screenshot under "Examples".
+* If you did not click "Initialize this repository with a README", the home page for this new repository will include Quick setup instructions and other suggestions on how to start your project. See the ["No README file"](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Creating-a-new-Github-project/_edit#no-readme-file "Example new repository with a README file") screenshot under "Examples".
 
 ## Examples
 ### No README file
-If you did not click "Initialize this repository with a README", the home page for this new repository will include Quick setup instructions and other suggestions on how to start your project.
+Includes Quick setup instructions and other suggestions on how to start your project.
 ![Screenshot of a new Github repository, with no README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/screenshot02_NewGithubProject.png "Screenshot of a new Github repository, with no README page")
 
 ### With a README file
-If you clicked "Initialize this repository with a README", the home page for this new repository will include a default README section containing the repository name and any description you provided. This README file will be in Markdown format, and can be edited through the Github site.
+Includes a default README section containing the repository name and any description you provided.
 ![Screenshot of a new Github repository, with a README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/screenshot03_NewGithubProject.png "Screenshot of a new Github repository, with a README page")
