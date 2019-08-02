@@ -1,11 +1,15 @@
 # Starting OpenOffice Calc
 ## Summary
 Here you will find information about starting with OpenOffice Calc.
+##Prerequisites
+You will need a computer with a current installation of Apache OpenOffice.
 ## About this task
-Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet program. This tool allows you to perform various types of calculations, ranging from basic aritmetic operations (substract, devide, multiply) to advanced operations such as calculating a square root, creating graphs, budget forecasts, and more. 
-1. Click on your Windows start button.
-1. In the search filed type Calc. The system shows you a list of results, including the calculator tool. 
-1. Click the OpenOffice Calc tool in the list of found applications.
+Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet program. This tool allows you to perform various types of calculations, ranging from basic arithmetic operations (subtract, divide, multiply) to advanced operations such as calculating a square root, creating graphs, budget forecasts, and more. 
+1. Click on your Windows start button.  
+![Windows start menu logo](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/scaled_w10startmenu.png "Windows start menu logo")
+1. In the search field type Calc. The system shows you a list of results, including the calculator tool. 
+1. Click the OpenOffice Calc tool in the list of found applications.  
+![OpenOffice Calc icon](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Icon_OpenOfficeCalc_Scaled.jpg "OpenOffice Calc icon")
 ## Results
 The OpenOffice Calc program is started and ready to be used.
 
@@ -13,18 +17,26 @@ The OpenOffice Calc program is started and ready to be used.
 ## Summary
 Here you will find information on how to sum up two numbers using OpenOffice Calc.
 ## About this task
-1. Start OpenOffice Calc. A blank spreadsheet will appear.
-1. On the screen click the blank cell in column A, row 1. Type the first number you want to add.
-1. Click the blank cell below the number you added, column A, row 2. Type the second number you want to add. 
-1. Click the blank cell below the last number you typed.
-1. Locate the equation toolbar near the top of the spreadsheet.
-1. Click on the Sigma symbol (Ʃ) in the equation toolbar.
+1. Start OpenOffice Calc. A blank spreadsheet will appear.  
+![Calc blank spreadsheet](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_01.png "Calc blank spreadsheet")
+1. On the screen click the blank cell in column A, row 1. Type the first number you want to add.  
+![Calc screenshot first number](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_02.png "Calc screenshot first number")
+1. Click the blank cell below the number you added, column A, row 2. Type the second number you want to add.  
+![Calc screenshot second number](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_03.png "Calc screenshot second number")
+1. Click the blank cell below the last number you typed.  
+![Calc screenshot begin summation](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_04.png "Calc screenshot begin summation")
+1. Locate the equation toolbar near the top of the spreadsheet.  
+![Calc select equation toolbar](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_04A.png "Calc select equation toolbar")
+1. Click on the Sigma symbol (Ʃ) in the equation toolbar.  
+![Calc screenshot sigma icon](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_05A.png "Calc screenshot sigma icon")
     * A blue rectangle will appear around the cells containing the two numbers that you entered.
     * SUM (A1:A2) will appear in the blank cell, which indicated the spreadsheet cells in the list of numbers to be summed.
-    * Check the blue rectangle and confirm that it includes the two numbers you want to sum. If not, then use your cursor to highlight the values you want to add, and then click on the Sigma symbol (Ʃ) in the equation toolbar.
+    * Check the blue rectangle and confirm that it includes the two numbers you want to sum. If not, then use your cursor to highlight the values you want to add, and then click on the Sigma symbol (Ʃ) in the equation toolbar.  
+![Calc screenshot sum numbers](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_06A.png)
 1. Press the Enter button. 
 ## Results
-The sum will appear in the blank cell below the list of two numbers you entered.
+The sum will appear in the blank cell below the list of two numbers you entered.  
+![Calc screenshot sum of two numbers](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_07A.png)
 
 # Summing Up More than Two (2) Numbers Using OpenOffice Calc
 ## Summary
