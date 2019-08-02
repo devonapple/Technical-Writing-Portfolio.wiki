@@ -11,7 +11,8 @@ Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet pr
 1. Click the OpenOffice Calc tool in the list of found applications.  
 ![OpenOffice Calc icon](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Icon_OpenOfficeCalc_Scaled.jpg "OpenOffice Calc icon")
 ## Results
-The OpenOffice Calc program is started and ready to be used.
+The OpenOffice Calc program is started and ready to be used.  
+![Calc blank spreadsheet](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_01.png "Calc blank spreadsheet")
 
 # Summing Up Two (2) Numbers Using OpenOffice Calc
 ## Summary
