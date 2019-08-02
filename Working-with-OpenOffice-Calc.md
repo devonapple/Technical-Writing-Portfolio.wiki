@@ -1,7 +1,7 @@
 # Starting OpenOffice Calc
 ## Summary
 Here you will find information about starting with OpenOffice Calc.
-##Prerequisites
+## Prerequisites
 You will need a computer with a current installation of Apache OpenOffice.
 ## About this task
 Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet program. This tool allows you to perform various types of calculations, ranging from basic arithmetic operations (subtract, divide, multiply) to advanced operations such as calculating a square root, creating graphs, budget forecasts, and more. 
