@@ -7,7 +7,7 @@ You will need a computer with a current installation of Apache OpenOffice.
 Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet program. This tool allows you to perform various types of calculations, ranging from basic arithmetic operations (subtract, divide, multiply) to advanced operations such as calculating a square root, creating graphs, budget forecasts, and more. 
 1. Click on your Windows start button.  
 ![Windows start menu logo](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/scaled_w10startmenu.png "Windows start menu logo")
-1. In the search field type Calc. The system shows you a list of results, including the calculator tool. 
+1. In the search field type 'Calc'. The system shows you a list of results, including the calculator tool. 
 1. Click the OpenOffice Calc tool in the list of found applications.  
 ![OpenOffice Calc icon](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Icon_OpenOfficeCalc_Scaled.jpg "OpenOffice Calc icon")
 ## Results
