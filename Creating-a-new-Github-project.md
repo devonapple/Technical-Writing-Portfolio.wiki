@@ -12,7 +12,7 @@ In order to create a new project in Github, you require the following:
 
 ## Steps
 1. Open your web browser and log into Github.
-1. Click on the "+" icon in the upper right-hand corner of the Github page and select "New repository" from the drop-down menu. **Option:** You can also click on the "Start a Project" button on your Github homepage. ![Screenshot of the Github page for creating a new repository](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/screenshot01_NewGithubProject.png "Screenshot of the Github page for creating a new repository")
+1. Click on the "+" icon in the upper right-hand corner of the Github page and select "New repository" from the drop-down menu. **Option:** You can also click on the "Start a Project" button on your Github homepage. ![Screenshot of the Github page for creating a new repository](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/newproject/screenshot01_NewGithubProject.png "Screenshot of the Github page for creating a new repository")
 1. Enter a name for your repository in the "Repository name" text box.
 1. You may add a description in the "Description" text box.
 1. Click the "Public" radio button if you want your project to be accessible by the Github community, or click the "Private" radio button if you want to control who has access to your project.
@@ -28,8 +28,8 @@ In order to create a new project in Github, you require the following:
 ## Examples
 ### No README file
 Includes Quick setup instructions and other suggestions on how to start your project.
-![Screenshot of a new Github repository, with no README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/screenshot02_NewGithubProject.png "Screenshot of a new Github repository, with no README page")
+![Screenshot of a new Github repository, with no README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/newproject/screenshot02_NewGithubProject.png "Screenshot of a new Github repository, with no README page")
 
 ### With a README file
 Includes a default README section containing the repository name and any description you provided.
-![Screenshot of a new Github repository, with a README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/screenshot03_NewGithubProject.png "Screenshot of a new Github repository, with a README page")
+![Screenshot of a new Github repository, with a README page](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/newproject/screenshot03_NewGithubProject.png "Screenshot of a new Github repository, with a README page")
