@@ -2,7 +2,7 @@
 ## Summary
 Here you will find information about starting with OpenOffice Calc. This is for users with experience using a computer and a calculator, but limited experience with a spreadsheet program.
 ## Prerequisites
-You will need a computer with a current installation of Apache OpenOffice.
+You will need a computer with a current installation of Apache OpenOffice. To install this program, [click here](https://www.openoffice.org/download/common/instructions.html "How to install Apache OpenOffice").
 ## About this task
 Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet program. This tool allows you to perform various types of calculations, ranging from basic arithmetic operations (subtract, divide, multiply) to advanced operations such as calculating a square root, creating graphs, budget forecasts, and more.
 1. Click on your Windows start button.  
@@ -18,7 +18,7 @@ The OpenOffice Calc program is started and ready to be used.
 ## Summary
 Here you will find information on how to sum up two numbers using OpenOffice Calc. This is for users with experience using a computer and a calculator, but limited experience with a spreadsheet program.
 ## About this task
-1. Start OpenOffice Calc. A blank spreadsheet will appear.  
+1. Start OpenOffice Calc ([click here](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Working-with-OpenOffice-Calc#starting-openoffice-calc "Starting OpenOffice Calc") for more information on starting OpenOffice Calc). A blank spreadsheet will appear.  
 ![Calc blank spreadsheet](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_01.png "Calc blank spreadsheet")
 1. On the screen click the blank cell in column A, row 1. Type the first number you want to add.  
 ![Calc screenshot first number](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_02.png "Calc screenshot first number")
@@ -43,8 +43,7 @@ The sum will appear in the blank cell below the list of two numbers you entered.
 ## Summary
 Here you will find information on how to sum up more than two numbers using OpenOffice Calc.  This is for users with experience using a computer and a calculator, but limited experience with a spreadsheet program.
 ## About this task
-1. Start OpenOffice Calc. A blank spreadsheet will appear.  
-![Calc blank spreadsheet](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_01.png "Calc blank spreadsheet")
+1. Start OpenOffice Calc ([click here](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Working-with-OpenOffice-Calc#starting-openoffice-calc "Starting OpenOffice Calc") for more information on starting OpenOffice Calc). A blank spreadsheet will appear. 
 1. On the screen click the blank cell in column A, row 1. Type the first number you want to add.  
 ![Calc screenshot first number](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_02.png "Calc screenshot first number")
 1. Click the blank cell below the number you added, column A, row 2. Type the next number you want to add.  
