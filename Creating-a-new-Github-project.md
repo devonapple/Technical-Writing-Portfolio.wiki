@@ -5,7 +5,7 @@ This document contains instructions on how to create a new project in Github tha
 ## Prerequisites
 In order to create a new project in Github to manage an existing file repository, you require the following:
 * An account on Github. If you need to create a Github account, [click here](https://help.github.com/en/articles/signing-up-for-a-new-github-account "Signing up for a new Github account.").
-* A repository of files for this project that you want to include in your Github repository.
+* A repository of files for this project that you want to manage using Github.
 * A local installation of Github on your computer. If you need to install Github on your computer, [click here](https://help.github.com/en/articles/set-up-git "Installing Git on your computer.").
 
 ## Steps
