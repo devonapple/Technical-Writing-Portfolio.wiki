@@ -17,8 +17,8 @@ You may also click on the "Start a Project" button on your Github homepage.
 1. You may add a description in the "Description" text box.
 1. If you want your project to be accessible by the Github community, then click the "Public" radio button, or else click the "Private" radio button to control who has access to your project.
 1. Make sure that the check box next to "Initialize this repository with a README" is empty.
-1. You may click the "Add .gitignore" button to specify the types of files you want Git to ignore when tracking changes. [Click here](https://help.github.com/en/articles/ignoring-files "Ignoring files in Git.") for more information about ignoring files in Git.
-1. You may click the "Add a license" button to select an open source license for your project. [Click here](https://choosealicense.com "Choosing an open source license.") for more information about open source licenses.
+1. Specify the types of files you want Git to ignore when tracking changes by clicking the "Add .gitignore" button. [Click here](https://help.github.com/en/articles/ignoring-files "Ignoring files in Git.") for more information about ignoring files in Git.
+1. Select an open source license for your project by clicking the "Add a license" button. [Click here](https://choosealicense.com "Choosing an open source license.") for more information about open source licenses.
 1.  Click the "Create repository" button and your new repository home page will appear.
 
 ## Result
@@ -43,8 +43,8 @@ You may also click on the "Start a Project" button on your Github homepage. ![Sc
 1. You may add a description in the "Description" text box.
 1. If you want your project to be accessible by the Github community, then click the "Public" radio button, or else click the "Private" radio button to control who has access to your project.
 1. Click the check box next to "Initialize this repository with a README".
-1. You may click the "Add .gitignore" button to specify the types of files you want Git to ignore when tracking changes. [Click here](https://help.github.com/en/articles/ignoring-files "Ignoring files in Git.") for more information about ignoring files in Git.
-1. You may click the "Add a license" button to select an open source license for your project. [Click here](https://choosealicense.com "Choosing an open source license.") for more information about open source licenses.
+1. Specify the types of files you want Git to ignore when tracking changes by clicking the "Add .gitignore" button. [Click here](https://help.github.com/en/articles/ignoring-files "Ignoring files in Git.") for more information about ignoring files in Git.
+1. Select an open source license for your project by clicking the "Add a license" button. [Click here](https://choosealicense.com "Choosing an open source license.") for more information about open source licenses.
 1.  Click the "Create repository" button and your new repository home page will appear.
 
 ## Result
