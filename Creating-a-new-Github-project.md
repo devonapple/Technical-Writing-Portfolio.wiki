@@ -1,6 +1,6 @@
 # Creating a new Github project when you have an existing file repository
 ## Summary
-This document contains instructions on how to create a new project in Github that you will use to manage an existing repository of files. This is intended for developers who will be working on a project using a computer for local changes which will be committed to Github.
+This document contains instructions on how to create a new project in Github that you will use to manage an existing repository of files. This is intended for developers who know how to use Git and will be working on a project using a computer for local changes which will be committed to Github.
 
 ## Prerequisites
 In order to create a new project in Github to manage an existing file repository, you require the following:
@@ -28,7 +28,7 @@ The home page for this new repository will include Quick setup instructions and 
 
 # Creating a new Github project to clone to your computer
 ## Summary
-This document contains instructions on how to create a new project in Github that you can clone to your computer. This is intended for developers who will be working on a project using a computer and committing changes to Github.
+This document contains instructions on how to create a new project in Github that you can clone to your computer. This is intended for developers who know how to use Git and will be working on a project using a computer for local changes which will be committed to Github.
 
 ## Prerequisites
 In order to create a new project in Github so you can clone it locally, you require the following:
