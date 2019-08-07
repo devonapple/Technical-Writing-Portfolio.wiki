@@ -1,4 +1,4 @@
-# Welcome to the Getting-Started-as-User-Assistance-Developer wiki!
+# Welcome to the wiki for getting started as a user assistance developer !
 ## This is my workspace for documentation practice.
 
 * [Creating a new Github project](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/wiki/Creating-a-new-Github-project "Creating a new Github project")
