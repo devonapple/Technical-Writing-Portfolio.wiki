@@ -14,7 +14,7 @@ Apache OpenOffice includes a program called Calc, a sophisticated spreadsheet pr
 The OpenOffice Calc program is started and ready to be used.  
 ![Calc blank spreadsheet](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_01.png "Calc blank spreadsheet")
 
-# Summing Up Two (2) Numbers Using OpenOffice Calc
+# How to Sum Up Two (2) Numbers Using OpenOffice Calc
 ## Summary
 Here you will find information on how to sum up two numbers using OpenOffice Calc. This is for users with experience using a computer and a calculator, but limited experience with a spreadsheet program.
 ## About this task
@@ -39,7 +39,7 @@ Here you will find information on how to sum up two numbers using OpenOffice Cal
 The sum will appear in the blank cell below the list of two numbers you entered.  
 ![Calc screenshot sum of two numbers](https://github.com/devonapple/JPDocu-TechnicalWriting-20190731/blob/master/images/calc/Screenshot_Calc_07A.png "Calc screenshot sum of two numbers")
 
-# Summing Up More than Two (2) Numbers Using OpenOffice Calc
+# How to Sum Up More than Two (2) Numbers Using OpenOffice Calc
 ## Summary
 Here you will find information on how to sum up more than two numbers using OpenOffice Calc.  This is for users with experience using a computer and a calculator, but limited experience with a spreadsheet program.
 ## About this task
